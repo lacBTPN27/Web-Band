@@ -1,0 +1,547 @@
+* { 
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/* common */
+.clear {
+    clear: both;
+}
+
+.row {
+    margin-left: -8px;
+    margin-right: -8px;
+}
+
+.row::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.col {
+    float: left;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+.col-half {
+    width: 50%;
+}
+
+.col-third {
+    width: 33.33333%;
+}
+
+.col-full {
+    width: 100%;
+}
+
+.text-center {
+    text-align: center !important; 
+}
+
+.mt-8 {
+    margin-top: 8px !important;
+}
+
+.mt-16 {
+    margin-top: 16px !important;
+}
+
+
+#content .btn    {
+    cursor: pointer;
+    padding: 11px 16px;   
+    color: #fff;
+    background-color: #000;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+    border: none;
+    
+}
+
+#content .btn:hover {
+    background-color: #ccc;
+    color: #000;
+}
+
+.pull-right {
+    float:right !important;
+}
+
+
+
+/* main */
+#main {
+    
+}
+
+html {
+    /* hành vi khi cuộn */
+    scroll-behavior: smooth;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+#header {
+    height: 46.5px;
+    background-color: #000;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    /* Thuộc tính về độ sâu của một đối tượng so với đối tượng khác */
+    z-index: 1;
+}
+
+#nav {
+    display: inline-block;
+}
+
+#nav, .subnav {
+    list-style-type: none;
+}
+
+#nav > li {
+    display: inline-block;
+}
+
+#nav li {
+    
+    position: relative;
+}
+
+#nav > li > a {
+    color: #fff;
+    text-transform: uppercase;
+}
+
+#nav li a {
+
+    text-decoration: none;
+    line-height: 46.5px;
+    padding: 0 24px;
+    display: inline-block;
+}
+
+#nav li:hover .subnav {
+     display: block;
+}
+
+#nav > li:hover > a,
+#nav .subnav li:hover {
+    background-color: #ccc;
+    color: #000;
+       
+}
+
+/* Phần more */
+#nav .subnav {
+    display: none;
+    min-width: 160px;
+    top: 100%;
+    position: absolute;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgb(0, 0, 0, 0.3);
+}
+
+#nav .subnav a {
+    color: #000;
+    padding: 0 12x; 
+    line-height: 38.5px;
+
+}
+
+#nav .nav-arrow-down {
+    font-size: 14px;
+}
+
+#header .search-button {
+    float: right;
+    padding: 0 21px;
+}
+
+#header .search-button:hover {
+    color: #fff;
+    background-color: #f44336;
+    cursor: pointer;
+
+}
+
+#header .search-icon {
+    color: #fff;
+    font-size: 20px;
+    line-height: 46.5px;
+    
+}
+
+#slider {
+    /* Trục toạ độ được đặt góc trên bên trái */
+    position: relative;
+    margin-top: 46.5px;
+    /* khi value để giá trị 50% là 50% chiều ngang của chính nó  */
+    padding-top: 50%;
+    /* Dấu / thể hiện là nó sẽ trỏ thẳng vào thư mục cái website của chúng ta */
+    /* url(.......) top center là kiểu viết shorthand để link ảnh */
+    background: url('/assets/img/slider/slider1.jpg') top center / cover no-repeat;
+}
+
+#slider .text-content {
+    position: absolute;
+    color: #fff;
+    bottom: 48px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+
+
+} 
+
+#slider .text-heading {
+    /* Độ mỏng, dày của chữ   */
+    font-weight: 500;
+    /* kích cỡ của text */
+    font-size: 24px;
+}   
+
+#slider .text-description {
+    font-size: 15px;
+    margin-top: 25px;
+}
+
+
+#content {
+    
+}
+
+#content .content-section {
+    width: 800px;
+    padding: 64px 0 112px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#content .section-heading {
+    font-size: 30px;
+    font-weight: 300;
+    text-align: center;
+    /* chỉnh khoảng cách giữa các con chữ trong 1 chữ */
+    letter-spacing: 4px;
+    
+
+}
+
+#content .section-sub-heading {
+    text-align: center;
+    margin-top: 25px;
+    /*chức năng chỉnh kiểu dạng của chữ : nghiên*/
+    font-style: italic;
+    /* chỉnh màu của chữ, hình ảnh: giá trị từ 0 - 1 */
+    opacity: 0.6;
+    
+}
+
+#content .about-text {
+    margin-top: 25px;
+    /* thuộc tính có chức năng về căn chỉnh văn bản, chữ bên: phải,giữa: center, trái, căn đều 2 bên: justify */
+    text-align: justify;
+    /* Chỉnh độ cao của 1 dòng */
+    line-height: 1.4;
+}
+
+
+#content .about-text,
+#content .section-sub-heading {
+    font-size: 15px;
+}
+
+#content .members-list {
+    margin-top: 48px;
+    /* Cách dùng overflow để sử lý vấn đề dùng float của cha */
+    /* overflow: hidden; */
+    
+}
+
+#content .member-name {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+#content .member-img {
+    width: 154px;
+    margin-top: 15px;
+    border-radius: 4px;
+}
+
+/* Tour section */
+#content .tour-section {
+    background-color: #000;
+    
+}
+.text-white {
+    color: #fff !important;
+}
+
+.ticket-list {
+    margin-top: 40px;
+    /* khi đặt list sẽ có các bullet point, chức năng bỏ các nút này */
+    list-style: none;
+    background-color: #fff;
+}
+
+.ticket-list li {
+    color: #757575;
+    font-size: 15px;
+    padding: 9px 16px;
+    border-bottom: 1px solid #ddd;
+
+}
+
+.ticket-list .sout-out {
+    color: #fff;
+    background-color: #f44336;
+    padding: 3px 4px;
+    margin-left: 16px;
+}
+ 
+.ticket-list .quantity {
+    color:#fff;
+    background-color: #000;
+    float: right;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 24px;
+    margin-top: -3px;
+}
+/* Places */
+#content .places-list {
+    margin-top: 32px;
+}
+
+
+#content .place-img {
+    /* ảnh sẽ tự điều chỉnh bằng thẻ div cha */
+    width: 100%;
+    /* Sử dụng cái này do giữa ảnh và content có khoảng cách do img để in line */
+    display: block;
+
+}
+
+#content .place-img:hover {
+    opacity: 0.6;
+}
+
+#content .place-content {
+    background-color: #fff;
+    padding: 16px;
+    font-size: 15px;
+}
+
+#content .place-heading {
+    font-size: 15px;
+    font-weight: 600;
+    
+}
+
+#content .place-time {
+    margin-top: 15px;
+    color: #757575;
+    
+}
+
+#content .place-desc {
+    margin-top: 15px;
+    line-height: 1.4;
+}
+
+
+/* MODAL mua vé */
+
+.modal {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: rgb(0, 0, 0, 0.4);
+    /* Sửa flex để hiển thị  */
+    display: none;
+    /* để cho thằng modal-container nằm giữa modal */
+    align-items: center;
+    justify-content: center;
+}
+
+.open {
+    display: flex;
+}
+
+
+.modal-container {
+    background-color: #fff;
+    width: 900px;
+    max-width: calc(100% - 32px);
+    min-height: 200px;
+    position: relative;
+    animation: modalFadeIn ease 0.6s;
+
+}
+
+.modal .modal-close {
+    position: absolute;
+    color: #fff;
+    top: 0;
+    right: 0;
+    padding: 8px 16px; 
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+.modal .modal-close:hover {
+    color: #000;
+    background-color: #ccc;
+} 
+
+.modal .modal-header {
+    color: #fff;
+    background-color: #009688;
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    letter-spacing: 4px;
+    font-weight: 400;
+    
+    
+}
+
+.modal .heading-icon {
+    margin-right: 16px;
+}
+
+
+.modal .modal-body {
+    padding: 16px;
+    
+}
+
+.modal .modal-label {
+    font-size: 15px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+
+.modal .modal-input {
+    border: 1px solid #ccc;
+    width: 100%;
+    padding: 11px;
+    font-size: 15px;
+    margin-bottom: 24px;
+}
+
+.modal #buy-tickets {
+    color: #fff;
+    background-color: #009688;
+    height: 54px;
+    width: 100%;
+    font-size: 15px;
+    /* Thuộc tính giúp chữ viết hoa hoặc thường */
+    text-transform: uppercase;
+    border: none;
+    padding: 16px;
+    cursor: pointer;
+}
+
+.modal #buy-tickets:hover {
+    opacity: 0.8;
+}
+
+.modal-footer {
+    padding: 16px;
+    text-align: right;
+}
+
+.modal-footer .modal-help a {
+    color: #2196F3;
+}
+
+
+@keyframes modalFadeIn {
+    from {
+        transform: translateY(-150px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* Contact form */
+
+.contact-section {
+    margin-top: 64px;
+}
+
+.contact-content {
+    margin-top: 48px;
+}
+
+.contact-info {
+    font-size: 18px;
+    line-height: 1.5;
+}
+/* selector nâng cao */
+.contact-info i[class*="ti-"] {
+    width: 30px;
+    display: inline-block;
+
+}
+
+.contact-form {
+    font-size: 15px;
+}
+
+.contact-form .form-control {
+    padding: 10px;
+    border: 1px solid #ccc;
+    width: 100%;
+}
+/* Map section */
+
+.map-section img {
+    width: 100%;
+}
+
+
+/* Footer section */
+#footer {
+    padding: 64px 16px;
+    text-align: center;
+    color: #000;
+}
+
+#footer .socials-list a {
+    color: rgba(0, 0, 0, 0.6);
+    font-size: 24px;
+    text-decoration: none;
+}
+
+#footer .copyright a:hover,
+#footer .socials-list a:hover {
+    opacity: 0.5;
+}
+
+#footer .copyright  {
+    color: rgba(0, 0, 0, 0.6);
+    font-size: 15px;
+    margin: 15px 0;
+}
+
+
+#footer .copyright a {
+     color: rgba(0, 0, 0, 0.6);
+}
